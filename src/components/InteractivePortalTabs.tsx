@@ -4,7 +4,6 @@ import { useState } from "react";
 import {
   ShoppingCart,
   BarChart3,
-  CloudUpload,
   Plus,
   Minus,
   Trash2,
@@ -12,7 +11,7 @@ import {
   Terminal,
 } from "lucide-react";
 
-type TabId = "pos" | "owner" | "deploy";
+type TabId = "pos" | "owner";
 
 interface Product {
   id: string;
@@ -95,11 +94,11 @@ export function InteractivePortalTabs() {
             Eksplorasi Alur
           </span>
           <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1.5">
-            Simulasi Modul &amp; Cara Hosting
+            Simulasi Modul POS &amp; Owner
           </h2>
           <p className="text-sm text-slate-400 mt-2">
-            Coba langsung simulasi layar kasir, intip dashboard owner, atau lihat
-            alur deploy ke Vercel.
+            Coba langsung simulasi layar kasir atau intip ringkasan dashboard
+            owner.
           </p>
         </div>
 
@@ -128,19 +127,6 @@ export function InteractivePortalTabs() {
           >
             <BarChart3 className="w-4 h-4" />
             2. Dashboard Owner
-          </button>
-
-          <button
-            type="button"
-            onClick={() => setActiveTab("deploy")}
-            className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer ${
-              activeTab === "deploy"
-                ? "bg-emerald-600 text-white shadow-lg shadow-emerald-950/50"
-                : "bg-slate-900 border border-slate-800 text-slate-300 hover:bg-slate-800"
-            }`}
-          >
-            <CloudUpload className="w-4 h-4" />
-            3. Deploy Vercel
           </button>
         </div>
       </div>
@@ -363,52 +349,6 @@ export function InteractivePortalTabs() {
               <span className="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-emerald-300">
                 /api/settings
               </span>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* Tab 3: Panduan Deploy Vercel */}
-      {activeTab === "deploy" && (
-        <div className="rounded-3xl bg-slate-900/90 border border-slate-800 p-5 sm:p-6">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <div className="p-5 rounded-2xl bg-slate-950 border border-slate-800">
-              <span className="inline-block px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 text-xs font-bold">
-                Langkah 1
-              </span>
-              <h3 className="text-base font-bold text-white mt-3">
-                Fork / Clone Repository
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">
-                Siapkan source code Next.js Possify di akun GitHub, GitLab, atau
-                Bitbucket Anda.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-2xl bg-slate-950 border border-slate-800">
-              <span className="inline-block px-2.5 py-1 rounded-lg bg-teal-500/15 text-teal-400 text-xs font-bold">
-                Langkah 2
-              </span>
-              <h3 className="text-base font-bold text-white mt-3">
-                Konfigurasi Environment
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">
-                Hubungkan database cloud pilihan Anda dan masukkan variabel
-                environment pada dashboard project Vercel.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-2xl bg-slate-950 border border-slate-800">
-              <span className="inline-block px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 text-xs font-bold">
-                Langkah 3
-              </span>
-              <h3 className="text-base font-bold text-white mt-3">
-                Deploy &amp; Langsung Pakai
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">
-                Klik Deploy. Aplikasi kasir langsung online dengan HTTPS
-                otomatis dan siap di-install sebagai PWA di perangkat kasir.
-              </p>
             </div>
           </div>
         </div>
