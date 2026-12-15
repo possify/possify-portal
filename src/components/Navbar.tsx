@@ -6,7 +6,6 @@ import { Store, Menu, X, ArrowRight } from "lucide-react";
 const navLinks = [
   { href: "#fitur", label: "Fitur" },
   { href: "#simulasi", label: "Simulasi POS" },
-  { href: "#hosting", label: "Cara Hosting" },
   { href: "#faq", label: "FAQ" },
 ];
 
