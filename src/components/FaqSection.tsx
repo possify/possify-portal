@@ -19,11 +19,6 @@ const faqs = [
     answer:
       "Possify menggabungkan Cloud Database dengan Local Persistence agar data transaksi, produk, dan bahan baku tetap aman serta terasa cepat saat digunakan.",
   },
-  {
-    question: "Apakah sulit untuk melakukan self-hosting?",
-    answer:
-      "Tidak. Karena dibangun menggunakan Next.js dan Tailwind CSS, Anda cukup melakukan fork/clone repository, mengatur environment variable database, dan deploy 1-klik ke Vercel.",
-  },
 ];
 
 export function FaqSection() {
