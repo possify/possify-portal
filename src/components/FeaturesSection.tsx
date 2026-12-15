@@ -4,7 +4,6 @@ import {
   KeyRound,
   Cloud,
   Smartphone,
-  Rocket,
 } from "lucide-react";
 
 const features = [
@@ -42,13 +41,6 @@ const features = [
     title: "Installable PWA",
     description:
       "Bisa dipasang langsung di layar utama Android, iOS, tablet, maupun desktop layaknya aplikasi native.",
-  },
-  {
-    icon: Rocket,
-    accent: "teal",
-    title: "Mudah di-Hosting",
-    description:
-      "Arsitektur Next.js modern yang siap di-deploy ke Vercel dalam hitungan menit tanpa konfigurasi VPS.",
   },
 ];
 
